@@ -48,5 +48,7 @@ Demo: [https://globe.com/tips](https://globe.com/tips)
 #### Your Thoughts
 
 Authors: [Ethan Gould @ethangould](https://github.com/ethangould)
+
 Code: [https://github.com/EthanGould/your-thoughts](https://github.com/EthanGould/your-thoughts)
+
 Demo: [http://bdc--hackday-your-thoughts.dev.wordpress.boston.com/sports/extra-points/2016/12/22/us-ski-team-to-practice-at-vermonts-burke-mountain](http://bdc--hackday-your-thoughts.dev.wordpress.boston.com/sports/extra-points/2016/12/22/us-ski-team-to-practice-at-vermonts-burke-mountain) (VPN required)
