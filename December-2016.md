@@ -58,6 +58,7 @@ Demo: [https://globe.com/tips](https://globe.com/tips)
 
 #### Your Thoughts
 Pulls in quizzes and opinion-based polls to accompany news article content. Displays a realtime graph of each question's current voting stats.
+
 Author: [Ethan Gould @ethangould](https://github.com/ethangould)
 
 Code: [https://github.com/EthanGould/your-thoughts](https://github.com/EthanGould/your-thoughts)
