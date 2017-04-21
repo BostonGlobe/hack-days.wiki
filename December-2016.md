@@ -51,6 +51,7 @@ Code: [https://github.com/gopperman/trump-simulator](https://github.com/gopperma
 Authors: [Amanda Erickson @anhgal](https://github.com/anhgal), Todd Wallack, Christine Yoon 
 
 Code: [https://github.com/BostonGlobe/tips](https://github.com/BostonGlobe/tips)
+
 Demo: [https://globe.com/tips](https://globe.com/tips)
 
 ### Other Projects
